@@ -83,9 +83,25 @@ const Footer = () => {
         </div>
 
         {/* Bottom */}
-        <div className="border-t border-border pt-6 text-center">
-          <p className="text-muted-foreground text-sm flex items-center justify-center gap-1">
-            Made with <Heart className="w-4 h-4 text-deep-red fill-deep-red" /> by Sushma Home Foods © {currentYear}
+        <div className="border-t border-border pt-6 flex flex-col items-center gap-2">
+          <div className="flex justify-center items-center gap-1 text-muted-foreground text-sm">
+            Made with <Heart className="inline h-4 w-4 text-red-500 mx-1 fill-red-500" /> by
+            <a
+              href="https://staffarc.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1 text-orange-600 hover:underline font-medium"
+            >
+              <img
+                src="/staffarclogo.jpg"
+                alt="StaffArc logo"
+                className="h-5 w-5 object-contain"
+              />
+              StaffArc
+            </a>
+          </div>
+          <p className="text-muted-foreground text-xs">
+            Sushma Home Foods © {currentYear}
           </p>
         </div>
       </div>

@@ -30,7 +30,8 @@ const Cart = ({ isOpen, onClose, cartItems, onUpdateQuantity, onRemoveItem }: Ca
   const totalItemsCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
 
   const handleWhatsAppOrder = () => {
-    const phoneNumber = "919553791179";
+    // Updated mobile number
+    const phoneNumber = "919392541179";
     
     // Cleaned formatting to remove the question mark icons in WhatsApp
     const itemsList = cartItems
